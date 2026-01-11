@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(to bottom, white 0%, white 3%, transparent 3%),
+        linear-gradient(
+            to right,
+            black 0%,
+            black 10%,
+            blue 10%,
+            blue 90%,
+            black 90%,
+            black 100%
+        );
+    min-height: 100vh;
+    font-family: "Times New Roman", serif;
+    color: white;
+}
+
+.headerhitsongs {
+    text-align: center;
+    font-size: clamp(100px, 15vw, 200px);
+    color: black;
+    margin-top: 10px;
+}
+
+.songs-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 140px;
+    padding: 100px 0;
+}
+
+.song {
+    text-align: center;
+    max-width: 900px;
+}
+
+.song img {
+    width: 260px;          
+    height: auto;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.lyrics {
+    font-size: 26px;
+    line-height: 1.6;
+}

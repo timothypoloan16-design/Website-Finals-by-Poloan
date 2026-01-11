@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background:
+        linear-gradient(to bottom, white 0%, white 6%, transparent 6%),
+        linear-gradient(
+            to right,
+            black 0%,
+            black 10%,
+            blue 10%,
+            blue 90%,
+            black 90%,
+            black 100%
+        );
+    min-height: 100vh;
+    font-family: "Times New Roman", serif;
+    color: white;
+}
+
+
+.headermembers {
+    text-align: center;
+    font-size: clamp(100px, 15vw, 200px);
+    color: black;
+    margin-top: 10px;
+}
+
+
+.members-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0;
+    gap: 120px;
+}
+
+.member {
+    text-align: center;
+    max-width: 500px;
+}
+
+.member img {
+    width: 320px;
+    height: auto;
+}
+
+.name {
+    margin-top: 15px;
+    font-size: 30px;
+}
+
+.role {
+    margin-top: 5px;
+    font-size: 26px;
+}
